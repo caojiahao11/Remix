@@ -2,8 +2,19 @@
 pragma solidity ^0.8.20;
 
 contract Voting {
+
+    //
+    mapping(address=> uint256) private _votes;
+
     // 存储候选人得票数（候选人地址 => 得票数）
-    mapping(address => uint256) private _votes;
+    // mapping(address => uint256) private _votes;
+
+    // 一个vote函数，允许用户投票给某个候选人
+
+
+
+
+    //啥也没写
 
     // 事件：记录投票动作
     event Voted(address indexed candidate, address indexed voter, uint256 totalVotes);

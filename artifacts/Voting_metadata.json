@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.8.31+commit.fd3a2265"
+		"version": "0.8.30+commit.73712a01"
 	},
 	"language": "Solidity",
 	"output": {
@@ -72,26 +72,7 @@
 		],
 		"devdoc": {
 			"kind": "dev",
-			"methods": {
-				"getVotes(address)": {
-					"details": "获取候选人的得票数",
-					"params": {
-						"candidate": "候选人地址"
-					},
-					"returns": {
-						"_0": "得票数"
-					}
-				},
-				"resetVotes()": {
-					"details": "重置所有候选人的得票数（仅限合约所有者调用）"
-				},
-				"vote(address)": {
-					"details": "为候选人投票（每个地址仅能投票一次）",
-					"params": {
-						"candidate": "候选人地址"
-					}
-				}
-			},
+			"methods": {},
 			"version": 1
 		},
 		"userdoc": {
@@ -102,9 +83,9 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"Voting.sol": "Voting"
+			"solidity-Voting/Voting.sol": "Voting"
 		},
-		"evmVersion": "osaka",
+		"evmVersion": "prague",
 		"libraries": {},
 		"metadata": {
 			"bytecodeHash": "ipfs"
@@ -116,12 +97,20 @@
 		"remappings": []
 	},
 	"sources": {
-		"Voting.sol": {
-			"keccak256": "0x8ba7f1e915ed5971ee1626584d9c9dec080c7cb222eb8b756828cb82d3d4b012",
+		"solidity-Voting/IVoting.sol": {
+			"keccak256": "0xd4218d8e7fc5b36bb6c857e379509df4b47f1d74ecfada38018158a09dde5b90",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://8777b247c432cc2d9e422b2568b003f12a41d624e208efac40051f1e53c893f4",
-				"dweb:/ipfs/Qmf357Ut86QAKLeGghZXd1UHU9iQLANutrKir8RGkHiu1F"
+				"bzz-raw://d10172c1a08eabcfa9575108bc552916c1bd641d0e8ad52af94d19f068fd1b2f",
+				"dweb:/ipfs/QmUyhJv9pMZ9tcnHiF3o7jShgZ657tC6D6diw1YoosCbxu"
+			]
+		},
+		"solidity-Voting/Voting.sol": {
+			"keccak256": "0x6b5d6ae06a605e60f329bb6fbe4989634a0fbb51b06c47972dac79b8f10c38fd",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0e06cf8a88ee21f070f0f43546e33692b27eb81fad9d2dcc54589cbac9458131",
+				"dweb:/ipfs/QmZh9JHNqZSA58bdd226Ea8hYHtbt6XMfzSUUMAwc8BMcB"
 			]
 		}
 	},
