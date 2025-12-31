@@ -1,0 +1,92 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					}
+				],
+				"name": "IntToRoman",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_roman",
+						"type": "string"
+					}
+				],
+				"name": "RomantoInt",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Roman/Roman.sol": "Roman"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Roman/IRoman.sol": {
+			"keccak256": "0x900fb2b98dd5f3b7920eb5b345b251e3b38b4e84e3e053531c12f922798ee52a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://42298ab4908e168a372cda0adc16e84affe59fe24fe2a63a8760f7c16acdc58b",
+				"dweb:/ipfs/QmQRSZP9uswLp8uNrBwT5hemcwBs6zUAtjqViksEx6nqa9"
+			]
+		},
+		"Roman/Roman.sol": {
+			"keccak256": "0xb7399e4df4385436ee3c3d797254eece7ccf4c9a9fd761133711b58186440506",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://336b54d809e77dd8a30604002e4b7e28721dfdc47286ebb1423de3317ecbd704",
+				"dweb:/ipfs/QmS84vZF2WKNt4JUmtut5aF4RZUvdpKrzJGKjWctVJKDg1"
+			]
+		}
+	},
+	"version": 1
+}

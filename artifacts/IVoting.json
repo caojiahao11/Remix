@@ -49,9 +49,9 @@
 		},
 		"gasEstimates": null,
 		"methodIdentifiers": {
-			"getVotes(address)": "9ab24eb0",
-			"resetVotes()": "b9830ff1",
-			"vote(address)": "6dd7d8ea"
+			"Vote(address)": "f5b08346",
+			"getVote(address)": "8d337b81",
+			"resertvote()": "2975b310"
 		}
 	},
 	"abi": [
@@ -61,47 +61,34 @@
 				{
 					"indexed": true,
 					"internalType": "address",
-					"name": "candidate",
+					"name": "caditall",
 					"type": "address"
 				},
 				{
 					"indexed": true,
 					"internalType": "address",
-					"name": "voter",
+					"name": "voters",
 					"type": "address"
 				},
 				{
 					"indexed": false,
 					"internalType": "uint256",
-					"name": "totalVotes",
+					"name": "total",
 					"type": "uint256"
 				}
 			],
-			"name": "Voted",
+			"name": "voted",
 			"type": "event"
 		},
 		{
 			"inputs": [
 				{
 					"internalType": "address",
-					"name": "candidate",
+					"name": "caditall",
 					"type": "address"
 				}
 			],
-			"name": "getVotes",
-			"outputs": [
-				{
-					"internalType": "uint256",
-					"name": "",
-					"type": "uint256"
-				}
-			],
-			"stateMutability": "view",
-			"type": "function"
-		},
-		{
-			"inputs": [],
-			"name": "resetVotes",
+			"name": "Vote",
 			"outputs": [],
 			"stateMutability": "nonpayable",
 			"type": "function"
@@ -110,11 +97,24 @@
 			"inputs": [
 				{
 					"internalType": "address",
-					"name": "candidate",
+					"name": "caditall",
 					"type": "address"
 				}
 			],
-			"name": "vote",
+			"name": "getVote",
+			"outputs": [
+				{
+					"internalType": "uint256",
+					"name": "",
+					"type": "uint256"
+				}
+			],
+			"stateMutability": "nonpayable",
+			"type": "function"
+		},
+		{
+			"inputs": [],
+			"name": "resertvote",
 			"outputs": [],
 			"stateMutability": "nonpayable",
 			"type": "function"

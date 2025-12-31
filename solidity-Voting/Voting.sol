@@ -3,18 +3,7 @@ pragma solidity ^0.8.20;
 import "./IVoting.sol";
 
 contract Voting is IVoting{
-    // event Voted(address indexed candidate,address indexed voter,uint totalVotes);
-
-    // // 核心：候选人→总得票数（和投票者无关）
-    // mapping(address => uint256) private _votes;
-    // // 辅助：投票者→是否已投票（记录投票者状态）
-    // mapping(address => bool) private _hasVoted;
-    // // 辅助：投票者→投给的候选人（记录投票者行为）
-    // mapping(address => address) private _voterToCandidate;
-    // // 存储所有候选人，用于重置
-    // mapping(address => bool) private _candidateExists;
-
-        // 私有存储：核心数据保护
+    // 私有存储：核心数据保护
     mapping(address => uint256) private _votes;
     mapping(address => bool) private _hasVoted;
     address[] private _candidates; // 存储所有候选人，用于重置

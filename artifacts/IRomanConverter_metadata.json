@@ -1,0 +1,65 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "x",
+						"type": "string"
+					}
+				],
+				"name": "RomantoInt",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"RomanConverter/IRomanConverter.sol": "IRomanConverter"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"RomanConverter/IRomanConverter.sol": {
+			"keccak256": "0x33afbaf80e97e11307d1ec255d331a8364efaaa75d3bae31270b1ff851b1e6e0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0dbe97ff979ebd0513eec353d305d73187015389c631e22ce8b582c1cddf7e48",
+				"dweb:/ipfs/QmWMxqetzrGxbZRFph7tL9UKh7mu1bRAwnWfHrg6ezd8us"
+			]
+		}
+	},
+	"version": 1
+}

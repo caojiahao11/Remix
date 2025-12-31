@@ -1,0 +1,73 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_str",
+						"type": "string"
+					}
+				],
+				"name": "reverseString",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"ReverseString/Rever.sol": "Rever"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"ReverseString/IRever.sol": {
+			"keccak256": "0x616be631b01ce89c8e6dcba7e4f061e68a7e3d191c269518381e30db784ac32f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0d75a512dab4907798446959f8a82c15d353995d2afe29205fc2dbeffecd4958",
+				"dweb:/ipfs/QmRGCqG6SNHj7pYvFs5f2iwfSzBYF3nzLhRMLwPgAnTjeF"
+			]
+		},
+		"ReverseString/Rever.sol": {
+			"keccak256": "0xe7cb3fb2a97c29f72ac5deadffb84b7af72d0eb6dfb291d62db9952acb63622a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://6e8df7e2f7d07038f619375a7de6192b2e3b1e22d585450ab06f73784ff04deb",
+				"dweb:/ipfs/QmVcJ3JwRsmFYkB39sfkwGxtjCPdhBprDUNPY4nJuZhFde"
+			]
+		}
+	},
+	"version": 1
+}

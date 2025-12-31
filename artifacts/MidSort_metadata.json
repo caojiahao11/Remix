@@ -1,0 +1,89 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "_sortedArr",
+						"type": "uint256[]"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_target",
+						"type": "uint256"
+					}
+				],
+				"name": "binarySearch",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "index",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"binarySearch(uint256[],uint256)": {
+					"details": "二分查找核心方法（升序数组专用）",
+					"params": {
+						"_sortedArr": "升序排列的uint数组（必须有序！）",
+						"_target": "要查找的目标数值"
+					},
+					"returns": {
+						"index": "找到则返回对应索引，找不到返回 type(uint).max（等价于-1，Solidity无负数）"
+					}
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"MidSort/MidSort.sol": "MidSort"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"MidSort/IMidSort.sol": {
+			"keccak256": "0x8892649321eb01f64919f466a44694e6d6fdb96dfdf5f1de9bdf4fedb711d9f8",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://e22ebdaa9d14ab56e345dc789a0685148d663a5ab6ad60dc6e763804ef692527",
+				"dweb:/ipfs/QmWyTKuKB9Lf79kHScpTWvESyANxpp6Ap2kqvJck3RKLjW"
+			]
+		},
+		"MidSort/MidSort.sol": {
+			"keccak256": "0x01a6025bfc05f7b878d0bbe7677c8fd7b758a6dabb520f266dbacbabf4f769e6",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8899569d471fff753b9ade2e9b8e6a9069bca85d888f9a7038185087753e3df9",
+				"dweb:/ipfs/QmeTm5p7PrbfuBifsecaauXYnRzVc39FAwHJnAjaEWyCqw"
+			]
+		}
+	},
+	"version": 1
+}

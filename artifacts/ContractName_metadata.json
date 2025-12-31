@@ -1,0 +1,49 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"author": "YourName",
+			"details": "Additional developer notes (e.g., upgradeability, security assumptions)",
+			"kind": "dev",
+			"methods": {},
+			"title": "ContractName",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"notice": "A brief description of the contract's purpose",
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Rever/IRever.sol": "ContractName"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Rever/IRever.sol": {
+			"keccak256": "0x7755efa93f69b65dc18e8fe031a1a3ea7238eed65ea49c5201f8366f8d443477",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a621067794c84537981e62ca3ae3f00d10c83922db97a11a7c7412ee33f87efd",
+				"dweb:/ipfs/QmQcX2jvtvGqZmH8Ex18ukaF9muh4s7uSsHfNdibAKqRX5"
+			]
+		}
+	},
+	"version": 1
+}

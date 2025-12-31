@@ -11,47 +11,34 @@
 					{
 						"indexed": true,
 						"internalType": "address",
-						"name": "candidate",
+						"name": "caditall",
 						"type": "address"
 					},
 					{
 						"indexed": true,
 						"internalType": "address",
-						"name": "voter",
+						"name": "voters",
 						"type": "address"
 					},
 					{
 						"indexed": false,
 						"internalType": "uint256",
-						"name": "totalVotes",
+						"name": "total",
 						"type": "uint256"
 					}
 				],
-				"name": "Voted",
+				"name": "voted",
 				"type": "event"
 			},
 			{
 				"inputs": [
 					{
 						"internalType": "address",
-						"name": "candidate",
+						"name": "caditall",
 						"type": "address"
 					}
 				],
-				"name": "getVotes",
-				"outputs": [
-					{
-						"internalType": "uint256",
-						"name": "",
-						"type": "uint256"
-					}
-				],
-				"stateMutability": "view",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "resetVotes",
+				"name": "Vote",
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
@@ -60,11 +47,24 @@
 				"inputs": [
 					{
 						"internalType": "address",
-						"name": "candidate",
+						"name": "caditall",
 						"type": "address"
 					}
 				],
-				"name": "vote",
+				"name": "getVote",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "resertvote",
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
@@ -83,7 +83,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"solidity-Voting/IVoting.sol": "IVoting"
+			"Voting1/IVoting.sol": "IVoting"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -97,12 +97,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"solidity-Voting/IVoting.sol": {
-			"keccak256": "0xd4218d8e7fc5b36bb6c857e379509df4b47f1d74ecfada38018158a09dde5b90",
+		"Voting1/IVoting.sol": {
+			"keccak256": "0x131ec5d29c64e6a489c06dfaa08b49c021af8ea5997dcdf2ef115bddf2ad4337",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://d10172c1a08eabcfa9575108bc552916c1bd641d0e8ad52af94d19f068fd1b2f",
-				"dweb:/ipfs/QmUyhJv9pMZ9tcnHiF3o7jShgZ657tC6D6diw1YoosCbxu"
+				"bzz-raw://b436296cf4627d6acd2e22b9c5cf90cbc16716aad220677ab959b3fe225b4863",
+				"dweb:/ipfs/QmUZdezeQatAPZAdYuREeF9P9EtvxBiYbJgTJ5HQaPjAFc"
 			]
 		}
 	},

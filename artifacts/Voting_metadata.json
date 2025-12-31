@@ -11,34 +11,47 @@
 					{
 						"indexed": true,
 						"internalType": "address",
-						"name": "candidate",
+						"name": "caditall",
 						"type": "address"
 					},
 					{
 						"indexed": true,
 						"internalType": "address",
-						"name": "voter",
+						"name": "voters",
 						"type": "address"
 					},
 					{
 						"indexed": false,
 						"internalType": "uint256",
-						"name": "totalVotes",
+						"name": "total",
 						"type": "uint256"
 					}
 				],
-				"name": "Voted",
+				"name": "voted",
 				"type": "event"
 			},
 			{
 				"inputs": [
 					{
 						"internalType": "address",
-						"name": "candidate",
+						"name": "caditall",
 						"type": "address"
 					}
 				],
-				"name": "getVotes",
+				"name": "Vote",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "caditall",
+						"type": "address"
+					}
+				],
+				"name": "getVote",
 				"outputs": [
 					{
 						"internalType": "uint256",
@@ -51,20 +64,7 @@
 			},
 			{
 				"inputs": [],
-				"name": "resetVotes",
-				"outputs": [],
-				"stateMutability": "nonpayable",
-				"type": "function"
-			},
-			{
-				"inputs": [
-					{
-						"internalType": "address",
-						"name": "candidate",
-						"type": "address"
-					}
-				],
-				"name": "vote",
+				"name": "resertvote",
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
@@ -83,7 +83,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"solidity-Voting/Voting.sol": "Voting"
+			"Voting1/Voting.sol": "Voting"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -97,20 +97,20 @@
 		"remappings": []
 	},
 	"sources": {
-		"solidity-Voting/IVoting.sol": {
-			"keccak256": "0xd4218d8e7fc5b36bb6c857e379509df4b47f1d74ecfada38018158a09dde5b90",
+		"Voting1/IVoting.sol": {
+			"keccak256": "0x131ec5d29c64e6a489c06dfaa08b49c021af8ea5997dcdf2ef115bddf2ad4337",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://d10172c1a08eabcfa9575108bc552916c1bd641d0e8ad52af94d19f068fd1b2f",
-				"dweb:/ipfs/QmUyhJv9pMZ9tcnHiF3o7jShgZ657tC6D6diw1YoosCbxu"
+				"bzz-raw://b436296cf4627d6acd2e22b9c5cf90cbc16716aad220677ab959b3fe225b4863",
+				"dweb:/ipfs/QmUZdezeQatAPZAdYuREeF9P9EtvxBiYbJgTJ5HQaPjAFc"
 			]
 		},
-		"solidity-Voting/Voting.sol": {
-			"keccak256": "0x6b5d6ae06a605e60f329bb6fbe4989634a0fbb51b06c47972dac79b8f10c38fd",
+		"Voting1/Voting.sol": {
+			"keccak256": "0x7a619071463779555aa5c0bb853c21a684e784f2848129419f87140cfdad5dea",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://0e06cf8a88ee21f070f0f43546e33692b27eb81fad9d2dcc54589cbac9458131",
-				"dweb:/ipfs/QmZh9JHNqZSA58bdd226Ea8hYHtbt6XMfzSUUMAwc8BMcB"
+				"bzz-raw://5df7ce2613d406723727ac62c25c31f3e26c2f66f668981c6660a23036a86969",
+				"dweb:/ipfs/QmZ8zfjjpxvEvtU5n9qKJWhHW1jRiqB4PTtgGgxxhXopnb"
 			]
 		}
 	},

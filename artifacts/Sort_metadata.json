@@ -1,0 +1,80 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "x",
+						"type": "uint256[]"
+					},
+					{
+						"internalType": "uint256[]",
+						"name": "y",
+						"type": "uint256[]"
+					}
+				],
+				"name": "Sortz",
+				"outputs": [
+					{
+						"internalType": "uint256[]",
+						"name": "",
+						"type": "uint256[]"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"details": "排序算法的标准接口，支持对 uint256 数组进行原地排序",
+			"kind": "dev",
+			"methods": {},
+			"title": "ISort",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Sort/Sort.sol": "Sort"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Sort/ISort.sol": {
+			"keccak256": "0x055537fb9c73d862e2ba34ad82b7012402fbca0a39c23cf55af3fe29627bbb08",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0fde04b140395942d93e13ab66cfc1ff63e39ebc75c6d0dacdc49fa80d004d72",
+				"dweb:/ipfs/QmVxrrsrJQjNpiiYQQhcxhdf5Ek9LPZXYx1GWEvo5zifvX"
+			]
+		},
+		"Sort/Sort.sol": {
+			"keccak256": "0x84ec6a69bc43a474e6cfe9e900b2f5fde65cb6e8c70231ea08602cc59942b72d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f8c78ede44c76db46db0055b8dd3c2d0d2d5cf94ad2e557b8b8e5e568a8a13ec",
+				"dweb:/ipfs/QmTNQJ2bHXx9hKRnEtSuM2NCvRMCZ4tAobtHz4nwcSRH3T"
+			]
+		}
+	},
+	"version": 1
+}

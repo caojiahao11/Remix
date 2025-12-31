@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Rever/IRever.sol": "Irever"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Rever/IRever.sol": {
+			"keccak256": "0x2e89276561ae0ae6ad3caee31dc18d6a3660102e63ed3544fe9ae4b1c557fe30",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://4513548738e6f174003dd9b6ab8767132019887ca95a5bb978f800da03505179",
+				"dweb:/ipfs/Qmbdzu3ohathZbWkQ955QVGYVc7Re3tgvNpCqx3DabNGJe"
+			]
+		}
+	},
+	"version": 1
+}
